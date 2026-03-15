@@ -23,6 +23,18 @@ export function timeToMinutes(time: ReminderTime): number {
   return time.hour * 60 + time.minute;
 }
 
+export function withAdjustedHour(
+  time: ReminderTime,
+  deltaHours: number,
+): ReminderTime {
+  const nextHour = (time.hour + deltaHours + 24) % 24;
+
+  return {
+    hour: nextHour,
+    minute: time.minute,
+  };
+}
+
 export function generateReminderTimes(settings: ReminderSettings): ReminderTime[] {
   if (!settings.enabled || settings.intervalHours <= 0) {
     return [];
