@@ -10,7 +10,8 @@ Use planning first for any non-trivial request. The expected sequence is:
 4. implement in bounded scope
 5. validate
 6. leave repo memory
-7. open a PR
+7. merge cleanly and tag validated milestones or releases when appropriate
+8. open or finalize a PR
 
 ## Canonical Tracker
 
@@ -38,6 +39,17 @@ Use:
 
 Use a dedicated worktree under `.worktrees/<issue-number>-<slug>` for major work or for parallel tracks that should not share a working directory.
 
+## Labels And Tags
+
+Use GitHub labels to classify issues such as `feature`, `bug`, `process`, `ios`, and `mobile`.
+
+Use annotated Git tags to mark validated checkpoints after code is on `main`:
+
+- `milestone/<slug>` for important internal checkpoints
+- `v<major>.<minor>.<patch>` for release baselines
+
+Do not use tags as a substitute for issues, labels, or branches.
+
 ## Validation Standard
 
 Every PR and handoff must state:
@@ -64,3 +76,4 @@ Each PR must:
 - call out risks
 - record validation
 - identify explicit follow-up work if the branch does not complete the larger initiative
+- note whether a milestone or release tag should be created after merge

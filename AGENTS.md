@@ -18,6 +18,8 @@ Preferred flow for PulseOS:
 - implementation
 - validation
 - handoff
+- merge to `main`
+- annotated tag for milestone or release when appropriate
 - PR
 
 ## Isolation Rule
@@ -38,3 +40,12 @@ Meaningful work should update:
 
 - `docs/handoffs/`
 - `docs/decisions/` when durable behavior or architecture changes
+
+## Tag Rule
+
+Use labels for issue classification and use annotated Git tags only for validated checkpoints on `main`.
+
+Tag naming:
+
+- `milestone/<slug>`
+- `v<major>.<minor>.<patch>`

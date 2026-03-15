@@ -25,7 +25,8 @@ PulseOS is a personal habit app built with principal-style engineering disciplin
 4. Implement one coherent change.
 5. Validate locally and document any gaps.
 6. Capture handoff and decision notes when needed.
-7. Open a PR linked to the issue.
+7. Merge to `main` and create an annotated Git tag for validated milestones or releases when appropriate.
+8. Open or finalize the PR linked to the issue.
 
 ## Branching Standard
 
@@ -34,3 +35,11 @@ PulseOS is a personal habit app built with principal-style engineering disciplin
 - `codex/refactor-<issue-number>-<slug>`
 
 Use dedicated worktrees under `.worktrees/<issue-number>-<slug>` for major or parallel work.
+
+## Tagging Standard
+
+- Use GitHub labels to classify issues.
+- Use Git branches or worktrees to isolate implementation.
+- Use annotated Git tags only for validated checkpoints on `main`.
+- Milestone tags use `milestone/<slug>`.
+- Release tags use `v<major>.<minor>.<patch>`.
