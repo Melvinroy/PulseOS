@@ -1,0 +1,75 @@
+name: Feature request
+description: Create a scoped feature issue for PulseOS.
+title: "[Feature] "
+labels:
+  - feature
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One-paragraph description of the change.
+      placeholder: Describe the feature in one concise paragraph.
+    validations:
+      required: true
+  - type: textarea
+    id: user-value
+    attributes:
+      label: User Value
+      description: Why this matters to the user of PulseOS.
+      placeholder: Explain the user value.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Included behavior for this issue.
+      placeholder: |
+        - Included behavior 1
+        - Included behavior 2
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Checklist for successful completion.
+      placeholder: |
+        - [ ] Condition 1
+        - [ ] Condition 2
+        - [ ] Condition 3
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of Scope
+      description: Explicit exclusions.
+      placeholder: |
+        - Exclusion 1
+        - Exclusion 2
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: Manual and automated checks.
+      placeholder: |
+        - Manual:
+          - iOS behavior to verify
+        - Automated:
+          - tests/builds to run
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies / Follow-ups
+      description: Blockers or explicit follow-up issues.
+      placeholder: |
+        - Blocking issue or `None`
+        - Expected follow-up issue or `None`
+    validations:
+      required: true

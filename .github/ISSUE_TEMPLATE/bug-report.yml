@@ -1,0 +1,75 @@
+name: Bug report
+description: Create a scoped bug issue for PulseOS.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the failure and its impact.
+      placeholder: Describe the bug in one concise paragraph.
+    validations:
+      required: true
+  - type: textarea
+    id: user-value
+    attributes:
+      label: User Value
+      description: Why fixing this matters to the user of PulseOS.
+      placeholder: Explain the user impact.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Included fix behavior for this issue.
+      placeholder: |
+        - Correct behavior 1
+        - Correct behavior 2
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Checklist describing the corrected behavior.
+      placeholder: |
+        - [ ] Bug no longer reproduces in case 1
+        - [ ] Correct behavior is restored in case 2
+        - [ ] Regression coverage or validation is added
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of Scope
+      description: Explicit exclusions.
+      placeholder: |
+        - Exclusion 1
+        - Exclusion 2
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: Manual and automated checks.
+      placeholder: |
+        - Manual:
+          - iOS behavior to verify
+        - Automated:
+          - tests/builds to run
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies / Follow-ups
+      description: Blockers or explicit follow-up issues.
+      placeholder: |
+        - Blocking issue or `None`
+        - Expected follow-up issue or `None`
+    validations:
+      required: true
