@@ -17,6 +17,13 @@ PulseOS is a personal habit app built with principal-style engineering disciplin
 - Four-hour cadence inside the configured daily window
 - Local-only persistence
 
+## Local App Commands
+
+- `npm install`
+- `npm run start`
+- `npm run ios`
+- `npm run web`
+
 ## Delivery Flow
 
 1. Start in chat and clarify scope.
