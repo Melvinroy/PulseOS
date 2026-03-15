@@ -1,8 +1,25 @@
 import { SafeAreaView, StyleSheet, Text, View } from 'react-native';
 
-const cadenceHours = 4;
+import {
+  defaultReminderSettings,
+  formatReminderTime,
+  generateReminderTimes,
+} from '../domain/reminders';
 
-export function HomeScreen() {
+type HomeScreenProps = {
+  permissionState: 'granted' | 'denied' | 'undetermined';
+  scheduledCount: number;
+};
+
+const cadenceHours = defaultReminderSettings.intervalHours;
+const reminderPreview = generateReminderTimes(defaultReminderSettings)
+  .map(formatReminderTime)
+  .join(', ');
+
+export function HomeScreen({
+  permissionState,
+  scheduledCount,
+}: HomeScreenProps) {
   return (
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.container}>
@@ -15,6 +32,11 @@ export function HomeScreen() {
         <View style={styles.card}>
           <Text style={styles.cardLabel}>Initial cadence</Text>
           <Text style={styles.cardValue}>Every {cadenceHours} hours</Text>
+          <Text style={styles.cardMeta}>Preview: {reminderPreview}</Text>
+          <Text style={styles.cardMeta}>Permission: {permissionState}</Text>
+          <Text style={styles.cardMeta}>
+            Scheduled reminders: {scheduledCount}
+          </Text>
         </View>
       </View>
     </SafeAreaView>
@@ -79,8 +101,15 @@ const styles = StyleSheet.create({
     letterSpacing: 1,
   },
   cardValue: {
+    marginBottom: 12,
     color: '#102a43',
     fontSize: 24,
     fontWeight: '700',
+  },
+  cardMeta: {
+    marginTop: 4,
+    color: '#486581',
+    fontSize: 14,
+    lineHeight: 20,
   },
 });
